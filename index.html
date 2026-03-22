@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Why zoos are good | IELTS Academic Reading & Vocabulary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --bg-body: #f0f4fa; --text-primary: #1a2c3e; --b1-color: #e6b422; --b2-color: #2c9c6e; --c1-color: #d45c8c; --c2-color: #9b59b6; --shadow-sm: 0 12px 30px rgba(0, 0, 0, 0.05); --radius-xl: 28px; --radius-lg: 20px; }
+        body { font-family: 'Inter', sans-serif; background: linear-gradient(145deg, #eef2f9 0%, #e2eaf5 100%); height: 100vh; overflow: hidden; font-size: 0.85rem; }
+        .dashboard { display: flex; height: 100%; width: 100%; }
+        .reading-section { width: 58%; background: rgba(255, 255, 255, 0.96); overflow-y: auto; padding: 1.6rem 2rem; border-radius: 0 var(--radius-xl) var(--radius-xl) 0; box-shadow: 10px 0 30px -10px rgba(0, 0, 0, 0.08); border-right: 1px solid rgba(0, 0, 0, 0.05); }
+        .quiz-section { width: 42%; background: #f9fbfd; overflow-y: auto; padding: 1.6rem 1.5rem; border-left: 1px solid rgba(0, 0, 0, 0.05); }
+        .reading-section::-webkit-scrollbar, .quiz-section::-webkit-scrollbar { width: 6px; }
+        .reading-section::-webkit-scrollbar-track { background: #e9ecef; border-radius: 10px; }
+        .reading-section::-webkit-scrollbar-thumb { background: #b9c4cf; border-radius: 10px; }
+        h1 { font-family: 'Merriweather', serif; font-size: 1.7rem; font-weight: 700; background: linear-gradient(135deg, #1f3b4c, #2c5a6e); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 0.4rem; }
+        .brand-link { display: inline-flex; align-items: center; gap: 8px; background: #f1f5f9; padding: 5px 14px; border-radius: 60px; font-weight: 500; font-size: 0.75rem; color: #1e5f7a; text-decoration: none; transition: 0.2s; margin-bottom: 1rem; }
+        .brand-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0.5rem 0 1rem; }
+        .legend { display: flex; justify-content: center; gap: 1rem; margin: 0 0 1.4rem 0; position: sticky; top: 0; background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); padding: 0.5rem 0.8rem; border-radius: 60px; z-index: 20; }
+        .dot { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 0.7rem; padding: 3px 10px; border-radius: 40px; background: white; }
+        .dot span { width: 10px; height: 10px; border-radius: 20px; display: inline-block; }
+        .v { cursor: pointer; position: relative; display: inline-block; font-weight: 600; border-radius: 10px; padding: 0 2px; transition: background 0.1s; font-size: inherit; }
+        .v.b1 { background: rgba(230, 180, 34, 0.12); border-bottom: 1.5px solid var(--b1-color); }
+        .v.b2 { background: rgba(44, 156, 110, 0.1); border-bottom: 1.5px solid var(--b2-color); }
+        .v.c1 { background: rgba(212, 92, 140, 0.1); border-bottom: 1.5px solid var(--c1-color); }
+        .v.c2 { background: rgba(155, 89, 182, 0.1); border-bottom: 1.5px solid var(--c2-color); }
+        .dynamic-tooltip { position: fixed; z-index: 10000; background: #1e2f3c; color: #f0f3f8; border-radius: 20px; padding: 12px 16px; width: 320px; max-width: 85vw; font-size: 0.75rem; line-height: 1.45; box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); pointer-events: none; font-family: 'Inter', sans-serif; backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.1); }
+        .dynamic-tooltip b { color: #f7d44a; display: block; margin-bottom: 5px; font-size: 0.85rem; }
+        .dynamic-tooltip i { font-size: 0.65rem; color: #bfd7e5; display: inline-block; margin-bottom: 6px; }
+        .dynamic-tooltip .synonym { margin-top: 6px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 5px; color: #b9e6c9; font-size: 0.7rem; }
+        .dynamic-tooltip .context-note { margin-top: 8px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 6px; color: #f7d44a; font-size: 0.7rem; }
+        p { font-family: 'Merriweather', serif; font-size: 0.9rem; line-height: 1.65; color: #1f2f3c; margin-bottom: 1.2rem; text-align: justify; }
+        .vocab-table { width: 100%; border-collapse: collapse; margin: 2rem 0 1rem; background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06); font-size: 0.75rem; }
+        .vocab-table th { background: linear-gradient(135deg, #1f3e48 0%, #2c5a6e 100%); color: white; padding: 12px 10px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+        .vocab-table td { padding: 10px 10px; border-bottom: 1px solid #eef2f8; transition: background 0.2s ease; }
+        .vocab-table tr:hover td { background: #f8fbfe; }
+        .word-cell { font-weight: 700; }
+        .level-badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.65rem; font-weight: 600; margin-left: 6px; }
+        .quiz-card { background: white; border-radius: 22px; margin-bottom: 22px; padding: 1rem 1.2rem; border: 1px solid #eef2f8; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.02); transition: all 0.2s ease; }
+        .opt { display: block; width: 100%; text-align: left; padding: 10px 14px; margin: 6px 0; background: #ffffff; border: 1.5px solid #e2e9f0; border-radius: 50px; font-weight: 500; font-size: 0.8rem; cursor: pointer; transition: 0.2s; }
+        .opt:hover:not(:disabled) { background: #eef6fc; border-color: #7fbbd3; transform: scale(0.98); }
+        .correct { background: #d9f0e3 !important; border-color: #2c9c6e !important; }
+        .wrong { background: #ffe6ea !important; border-color: #e06c7c !important; }
+        .explanation { margin-top: 0.8rem; background: #f2f6f9; border-radius: 18px; padding: 10px 14px; font-size: 0.75rem; border-left: 4px solid #2c9c6e; display: none; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+        .score-area { background: linear-gradient(105deg, #1f3e48 0%, #17323b 100%); border-radius: 40px; padding: 8px 16px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; color: white; font-weight: 600; font-size: 0.8rem; }
+        .reset-quiz { background: rgba(255,255,245,0.2); border: none; color: white; border-radius: 40px; padding: 5px 14px; cursor: pointer; font-size: 0.7rem; transition: 0.2s; }
+        .reset-quiz:hover { background: rgba(255,255,245,0.35); transform: scale(0.96); }
+        .quiz-header-brand { background: #eef2f9; border-radius: 40px; padding: 8px 15px; margin-bottom: 18px; text-align: center; font-size: 0.8rem; font-weight: 500; display: inline-block; width: 100%; }
+        .section-title { font-size: 1.1rem; font-weight: 700; margin: 20px 0 10px; padding-bottom: 5px; border-bottom: 2px solid var(--b2-color); color: #1f3e48; }
+        .matching-grid { display: flex; flex-direction: column; gap: 12px; margin: 15px 0; }
+        .match-row { display: flex; flex-direction: column; background: #f8fafc; padding: 8px 12px; border-radius: 16px; }
+        .match-row-header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .match-word { font-weight: 700; width: 100px; color: #1e5f7a; }
+        .match-select { flex: 1; padding: 8px 12px; border-radius: 40px; border: 1.5px solid #e2e9f0; background: white; font-size: 0.8rem; cursor: pointer; }
+        .match-detail { margin-top: 8px; padding: 8px; background: #eef2f9; border-radius: 12px; font-size: 0.7rem; display: none; }
+        .match-detail.show { display: block; }
+        .matching-submit { background: #2c9c6e; color: white; border: none; padding: 8px 20px; border-radius: 40px; margin-top: 10px; cursor: pointer; font-weight: 600; transition: 0.2s; }
+        @media (max-width: 950px) { .dashboard { flex-direction: column; } .reading-section, .quiz-section { width: 100%; height: 50%; border-radius: 0; } body { overflow: auto; height: auto; } .dashboard { height: auto; } }
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <div class="reading-section">
+        <div style="text-align:center;">
+            <h1><i class="fas fa-paw"></i> Why zoos are good</h1>
+            <div class="brand-group">
+                <a href="https://www.facebook.com/nvtielts/" class="brand-link" target="_blank"><i class="fas fa-graduation-cap"></i> IELTS VĂN THẮNG - Academic Hub</a>
+            </div>
+        </div>
+        <div class="legend">
+            <div class="dot"><span style="background: var(--b1-color);"></span> B1 (Intermediate)</div>
+            <div class="dot"><span style="background: var(--b2-color);"></span> B2 (Upper-Int)</div>
+            <div class="dot"><span style="background: var(--c1-color);"></span> C1 (Advanced)</div>
+            <div class="dot"><span style="background: var(--c2-color);"></span> C2 (Proficient)</div>
+        </div>
+
+        <!-- READING PASSAGE: WHY ZOOS ARE GOOD (with all highlights, including new ones in paragraph D) -->
+        <p><strong>A.</strong> In my view, it is perfectly possible for many <span class="v b1" data-word="species" data-level="b1">species</span> of animals living in zoos or wildlife parks to have a <span class="v b1" data-word="quality" data-level="b1">quality</span> of life as high as, or higher than, in the wild. Animals in good zoos get a <span class="v b1" data-word="varied" data-level="b1">varied</span> and high-quality <span class="v b1" data-word="diet" data-level="b1">diet</span> with all the <span class="v b2" data-word="supplements" data-level="b2">supplements</span> required, and any <span class="v b1" data-word="illnesses" data-level="b1">illnesses</span> they might have will be treated. Their <span class="v b1" data-word="movement" data-level="b1">movement</span> might be somewhat <span class="v b2" data-word="restricted" data-level="b2">restricted</span>, but they have a safe environment in which to live, and they are <span class="v b2" data-word="spared bullying" data-level="b2">spared bullying</span> and social <span class="v c1" data-word="ostracism" data-level="c1">ostracism</span> by others of their kind. They do not suffer from the <span class="v b1" data-word="threat" data-level="b1">threat</span> or stress of <span class="v b1" data-word="predators" data-level="b1">predators</span>, or the <span class="v b2" data-word="irritation" data-level="b2">irritation</span> and pain of <span class="v b2" data-word="parasites" data-level="b2">parasites</span> or injuries. The average <span class="v b1" data-word="captive" data-level="b1">captive</span> animal will have a greater life <span class="v b2" data-word="expectancy" data-level="b2">expectancy</span> compared with its wild <span class="v b2" data-word="counterpart" data-level="b2">counterpart</span>, and will not die of <span class="v b2" data-word="drought" data-level="b2">drought</span>, of <span class="v b2" data-word="starvation" data-level="b2">starvation</span> or in the <span class="v b2" data-word="jaws" data-level="b2">jaws</span> of a <span class="v b1" data-word="predator" data-level="b1">predator</span>. A lot of very <span class="v b2" data-word="nasty" data-level="b2">nasty</span> things happen to truly ‘wild’ animals that simply don’t happen in good zoos, and to view a life that is ‘free’ as one that is automatically ‘good’ is, I think, an error. Furthermore, zoos <span class="v b2" data-word="serve several key purposes" data-level="b2">serve several key purposes</span>.</p>
+        <p><strong>B.</strong> Firstly, zoos <span class="v b2" data-word="aid" data-level="b2">aid</span> <span class="v b2" data-word="conservation" data-level="b2">conservation</span>. <span class="v c1" data-word="Colossal" data-level="c1">Colossal</span> numbers of species are becoming <span class="v b1" data-word="extinct" data-level="b1">extinct</span> across the world, and many more are increasingly <span class="v c1" data-word="threatened" data-level="c1">threatened</span> and therefore risk <span class="v b2" data-word="extinction" data-level="b2">extinction</span>. Moreover, some of these <span class="v c1" data-word="collapses" data-level="c1">collapses</span> have been sudden, <span class="v b2" data-word="dramatic" data-level="b2">dramatic</span> and unexpected, or were simply discovered very late in the day. A species protected in <span class="v b1" data-word="captivity" data-level="b1">captivity</span> can be <span class="v b2" data-word="bred up" data-level="b2">bred up</span> to provide a <span class="v b2" data-word="reservoir" data-level="b2">reservoir</span> population against a population <span class="v b2" data-word="crash" data-level="b2">crash</span> or <span class="v b2" data-word="extinction" data-level="b2">extinction</span> in the wild. A good number of species only exist in <span class="v b1" data-word="captivity" data-level="b1">captivity</span>, with many of these living in zoos. Still more only exist in the wild because they have been <span class="v b2" data-word="reintroduced" data-level="b2">reintroduced</span> from zoos, or have wild populations that have been boosted by <span class="v b2" data-word="captive bred" data-level="b2">captive bred</span> animals. Without these efforts there would be fewer species <span class="v b1" data-word="alive" data-level="b1">alive</span> today. Although <span class="v b2" data-word="reintroduction" data-level="b2">reintroduction</span> successes are <span class="v c1" data-word="few and far between" data-level="c1">few and far between</span>, the numbers are increasing, and the very fact that species have been saved or <span class="v b2" data-word="reintroduced" data-level="b2">reintroduced</span> as a result of <span class="v b2" data-word="captive breeding" data-level="b2">captive breeding</span> proves the value of such <span class="v b2" data-word="initiatives" data-level="b2">initiatives</span>.</p>
+        <p><strong>C.</strong> Zoos also provide education. Many children and adults, especially those in cities, will never see a wild animal beyond a <span class="v b1" data-word="fox" data-level="b1">fox</span> or <span class="v b1" data-word="pigeon" data-level="b1">pigeon</span>. While it is true that television <span class="v b2" data-word="documentaries" data-level="b2">documentaries</span> are becoming ever more detailed and impressive, and many natural history <span class="v b2" data-word="specimens" data-level="b2">specimens</span> are <span class="v b2" data-word="on display" data-level="b2">on display</span> in museums, there really is nothing to compare with seeing a living creature <span class="v c1" data-word="in the flesh" data-level="c1">in the flesh</span>, hearing it, smelling it, watching what it does and having the time to <span class="v b2" data-word="absorb" data-level="b2">absorb</span> details. That alone will bring a greater understanding and <span class="v b2" data-word="perspective" data-level="b2">perspective</span> to many, and hopefully give them a greater <span class="v b2" data-word="appreciation" data-level="b2">appreciation</span> for wildlife, conservation efforts and how they can contribute.</p>
+        <p><strong>D.</strong> In addition to this, there is also the education that can <span class="v b1" data-word="take place" data-level="b1">take place</span> in zoos through <span class="v b1" data-word="signs" data-level="b1">signs</span>, talks and <span class="v b1" data-word="presentations" data-level="b1">presentations</span> which directly communicate information to visitors about the animals they are seeing and their place in the world. This was an area where zoos used to be <span class="v b2" data-word="lacking" data-level="b2">lacking</span>, but they are now increasingly <span class="v b2" data-word="sophisticated" data-level="b2">sophisticated</span> in their communication and <span class="v b2" data-word="outreach" data-level="b2">outreach</span> work. Many zoos also work directly to educate <span class="v b2" data-word="conservation workers" data-level="b2">conservation workers</span> in other countries, or send their animal keepers abroad to contribute their knowledge and skills to those working in zoos and <span class="v b2" data-word="reserves" data-level="b2">reserves</span>, thereby helping to improve conditions and reintroductions all over the world.</p>
+        <p><strong>E.</strong> Zoos also play a key role in research. If we are to save wild species and <span class="v b2" data-word="restore" data-level="b2">restore</span> and repair <span class="v b2" data-word="ecosystems" data-level="b2">ecosystems</span> we need to know about how key species live, act and react. Being able to <span class="v b2" data-word="undertake" data-level="b2">undertake</span> research on animals in zoos where there is less risk and fewer <span class="v b2" data-word="variables" data-level="b2">variables</span> means real changes can be <span class="v c1" data-word="effected" data-level="c1">effected</span> on wild populations. Finding out about, for example, the <span class="v c2" data-word="oestrus" data-level="c2">oestrus</span> cycle of an animal or its <span class="v b2" data-word="breeding rate" data-level="b2">breeding rate</span> helps us manage wild populations. <span class="v b2" data-word="Procedures" data-level="b2">Procedures</span> such as <span class="v b2" data-word="capturing" data-level="b2">capturing</span> and moving at-risk or dangerous individuals are <span class="v b2" data-word="bolstered" data-level="b2">bolstered</span> by knowledge gained in zoos about doses for <span class="v b2" data-word="anaesthetics" data-level="b2">anaesthetics</span>, and by experience in <span class="v b2" data-word="handling" data-level="b2">handling</span> and transporting animals. This can make a real difference to conservation efforts and to the reduction of human-animal conflicts, and can provide a knowledge base for helping with the increasing threats of <span class="v b2" data-word="habitat destruction" data-level="b2">habitat destruction</span> and other problems.</p>
+        <p><strong>F.</strong> In conclusion, considering the many <span class="v b2" data-word="ongoing" data-level="b2">ongoing</span> global threats to the environment, it is hard for me to see zoos as anything other than <span class="v c1" data-word="essential" data-level="c1">essential</span> to the long-term survival of <span class="v b2" data-word="numerous" data-level="b2">numerous</span> species. They are <span class="v c1" data-word="vital" data-level="c1">vital</span> not just <span class="v b2" data-word="in terms of" data-level="b2">in terms of</span> protecting animals, but as <span class="v b2" data-word="a means of" data-level="b2">a means of</span> learning about them to <span class="v b2" data-word="aid" data-level="b2">aid</span> those still in the wild, as well as educating and informing the general population about these animals and their world so that they can <span class="v b2" data-word="assist" data-level="b2">assist</span> or at least accept the need to be more <span class="v c1" data-word="environmentally conscious" data-level="c1">environmentally conscious</span>. Without them, the world would be, and would increasingly become, a much poorer place.</p>
+
+        <table class="vocab-table" id="vocab-table">
+            <thead>...</thead>
+            <tbody id="vocab-table-body"></tbody>
+        </table>
+    </div>
+
+    <div class="quiz-section">
+        <div class="score-area">
+            <span><i class="fas fa-trophy"></i> MASTERY SCORE</span>
+            <span class="score-badge" id="scoreDisplay">0 / 44</span>
+            <button class="reset-quiz" id="resetQuizBtn"><i class="fas fa-sync-alt"></i> Reset</button>
+        </div>
+        <div class="quiz-header-brand">
+            <i class="fas fa-chalkboard-teacher"></i> <strong>IELTS VĂN THẮNG - Academic Hub</strong> — <a href="https://www.facebook.com/nvtielts/" target="_blank">facebook.com/nvtielts</a>
+        </div>
+        <h1 style="font-size: 1.4rem; margin-bottom: 0.3rem;"><i class="fas fa-question-circle"></i> Vocabulary & Comprehension Quiz</h1>
+        <div id="quiz-container"></div>
+    </div>
+</div>
+
+<script>
+    // ======================= VOCABULARY DATABASE (including new entries for signs, presentations, lacking, reserves) =======================
+    const vocabulary = [
+        { w: "species", lvl: "b1", en: "a group of living organisms consisting of similar individuals", vn: "Loài", syn: "type, kind, breed", ipa: "/ˈspiː.ʃiːz/" },
+        { w: "quality", lvl: "b1", en: "the standard of something as measured against other things", vn: "Chất lượng", syn: "standard, grade", ipa: "/ˈkwɒl.ə.ti/" },
+        { w: "varied", lvl: "b1", en: "incorporating different forms or types", vn: "Đa dạng", syn: "diverse, assorted", ipa: "/ˈveə.rid/" },
+        { w: "diet", lvl: "b1", en: "the kinds of food that a person or animal eats", vn: "Chế độ ăn", syn: "nutrition, fare", ipa: "/ˈdaɪ.ət/" },
+        { w: "supplements", lvl: "b2", en: "additional substances to improve nutrition", vn: "Thực phẩm bổ sung", syn: "additives, extras", ipa: "/ˈsʌp.lɪ.mənts/" },
+        { w: "illnesses", lvl: "b1", en: "diseases or periods of sickness", vn: "Bệnh tật", syn: "diseases, ailments", ipa: "/ˈɪl.nə.sɪz/" },
+        { w: "movement", lvl: "b1", en: "an act of changing physical location", vn: "Sự di chuyển", syn: "motion, shift", ipa: "/ˈmuːv.mənt/" },
+        { w: "restricted", lvl: "b2", en: "limited in extent or scope", vn: "Bị giới hạn", syn: "limited, confined", ipa: "/rɪˈstrɪk.tɪd/" },
+        { w: "spared bullying", lvl: "b2", en: "saved from being intimidated or harassed", vn: "Được tha khỏi bị bắt nạt", syn: "saved from harassment, protected", ipa: "phrase" },
+        { w: "ostracism", lvl: "c1", en: "exclusion from a society or group", vn: "Sự tẩy chay", syn: "exclusion, shunning", ipa: "/ˈɒs.trə.sɪ.zəm/" },
+        { w: "threat", lvl: "b1", en: "a statement of an intention to inflict harm", vn: "Mối đe dọa", syn: "danger, risk", ipa: "/θret/" },
+        { w: "predators", lvl: "b1", en: "animals that naturally prey on others", vn: "Động vật săn mồi", syn: "hunters, carnivores, killers", ipa: "/ˈpred.ə.təz/", context: "In the wild, animals constantly face the threat of being hunted. Zoos remove this danger, providing a safe environment." },
+        { w: "irritation", lvl: "b2", en: "the state of being annoyed or inflamed", vn: "Sự kích ứng", syn: "annoyance, discomfort", ipa: "/ˌɪr.ɪˈteɪ.ʃən/" },
+        { w: "parasites", lvl: "b2", en: "organisms living on or in a host", vn: "Ký sinh trùng", syn: "leeches, pests", ipa: "/ˈpær.ə.saɪts/" },
+        { w: "captive", lvl: "b1", en: "confined or imprisoned", vn: "Bị giam cầm", syn: "caged, imprisoned", ipa: "/ˈkæp.tɪv/" },
+        { w: "expectancy", lvl: "b2", en: "the state of expecting or anticipation", vn: "Tuổi thọ dự kiến", syn: "anticipation, hope", ipa: "/ɪkˈspek.tən.si/" },
+        { w: "counterpart", lvl: "b2", en: "a person or thing that corresponds to another", vn: "Đối tác, bản sao", syn: "equivalent, match", ipa: "/ˈkaʊn.tə.pɑːt/" },
+        { w: "drought", lvl: "b2", en: "a prolonged period of abnormally low rainfall", vn: "Hạn hán", syn: "dry spell, aridity", ipa: "/draʊt/" },
+        { w: "starvation", lvl: "b2", en: "suffering or death caused by lack of food", vn: "Nạn đói", syn: "hunger, famine", ipa: "/stɑːˈveɪ.ʃən/" },
+        { w: "jaws", lvl: "b2", en: "the mouthparts of an animal, especially for biting", vn: "Hàm (của động vật)", syn: "mouth, maw", ipa: "/dʒɔːz/" },
+        { w: "nasty", lvl: "b2", en: "very unpleasant or harmful", vn: "Tồi tệ, độc hại", syn: "unpleasant, awful", ipa: "/ˈnɑː.sti/" },
+        { w: "serve several key purposes", lvl: "b2", en: "fulfill multiple important functions", vn: "Phục vụ một số mục đích quan trọng", syn: "have multiple roles, function importantly", ipa: "phrase" },
+        { w: "aid", lvl: "b2", en: "to help or support", vn: "Hỗ trợ, giúp đỡ", syn: "assist, help", ipa: "/eɪd/" },
+        { w: "conservation", lvl: "b2", en: "protection of natural resources", vn: "Bảo tồn", syn: "preservation, safeguarding", ipa: "/ˌkɒn.səˈveɪ.ʃən/" },
+        { w: "Colossal", lvl: "c1", en: "extremely large", vn: "Khổng lồ", syn: "enormous, immense", ipa: "/kəˈlɒs.əl/" },
+        { w: "extinct", lvl: "b1", en: "no longer in existence", vn: "Tuyệt chủng", syn: "vanished, dead", ipa: "/ɪkˈstɪŋkt/" },
+        { w: "threatened", lvl: "c1", en: "at risk of extinction", vn: "Bị đe dọa", syn: "endangered, imperiled", ipa: "/ˈθret.ənd/" },
+        { w: "extinction", lvl: "b2", en: "the state of being extinct", vn: "Sự tuyệt chủng", syn: "disappearance, dying out", ipa: "/ɪkˈstɪŋk.ʃən/" },
+        { w: "collapses", lvl: "c1", en: "sudden failures or breakdowns", vn: "Sự sụp đổ", syn: "failures, crashes", ipa: "/kəˈlæp.sɪz/" },
+        { w: "dramatic", lvl: "b2", en: "sudden and striking", vn: "Đột ngột, ấn tượng", syn: "striking, remarkable", ipa: "/drəˈmæt.ɪk/" },
+        { w: "captivity", lvl: "b1", en: "condition of being confined", vn: "Sự nuôi nhốt", syn: "confinement, imprisonment", ipa: "/kæpˈtɪv.ə.ti/" },
+        { w: "bred up", lvl: "b2", en: "raised or reared (especially for a purpose)", vn: "Được nuôi dưỡng", syn: "raised, nurtured", ipa: "phrase" },
+        { w: "reservoir", lvl: "b2", en: "a supply or source of something", vn: "Nguồn dự trữ", syn: "store, supply", ipa: "/ˈrez.ə.vwɑːr/" },
+        { w: "crash", lvl: "b2", en: "a sudden dramatic decline", vn: "Sự sụp đổ đột ngột", syn: "collapse, fall", ipa: "/kræʃ/" },
+        { w: "reintroduced", lvl: "b2", en: "brought back to a former habitat", vn: "Tái thả vào tự nhiên", syn: "released, restored", ipa: "/ˌriː.ɪn.trəˈdjuːst/" },
+        { w: "captive bred", lvl: "b2", en: "bred in captivity", vn: "Được nuôi sinh sản trong điều kiện nhốt", syn: "captive-born, zoo-bred", ipa: "phrase" },
+        { w: "alive", lvl: "b1", en: "living, not dead", vn: "Còn sống", syn: "living, breathing", ipa: "/əˈlaɪv/" },
+        { w: "reintroduction", lvl: "b2", en: "the act of bringing a species back to its native habitat", vn: "Sự tái thả", syn: "restoration, re-establishment", ipa: "/ˌriː.ɪn.trəˈdʌk.ʃən/" },
+        { w: "few and far between", lvl: "c1", en: "rare; not frequent", vn: "Hiếm hoi", syn: "scarce, sporadic", ipa: "phrase" },
+        { w: "captive breeding", lvl: "b2", en: "breeding of animals in controlled conditions", vn: "Nuôi sinh sản trong điều kiện nhốt", syn: "conservation breeding", ipa: "phrase" },
+        { w: "initiatives", lvl: "b2", en: "new plans or strategies", vn: "Sáng kiến", syn: "projects, schemes", ipa: "/ɪˈnɪʃ.ə.tɪvz/" },
+        { w: "documentaries", lvl: "b2", en: "factual films or programs", vn: "Phim tài liệu", syn: "factual films, reports", ipa: "/ˌdɒk.jəˈmen.tər.iz/" },
+        { w: "specimens", lvl: "b2", en: "examples used for study", vn: "Mẫu vật", syn: "samples, examples", ipa: "/ˈspes.ɪ.mɪnz/" },
+        { w: "on display", lvl: "b2", en: "being shown to the public", vn: "Được trưng bày", syn: "exhibited, shown", ipa: "phrase" },
+        { w: "in the flesh", lvl: "c1", en: "in person; physically present", vn: "Trực tiếp, tận mắt", syn: "personally, actually", ipa: "phrase" },
+        { w: "absorb", lvl: "b2", en: "to take in and understand", vn: "Tiếp thu", syn: "assimilate, grasp", ipa: "/əbˈzɔːb/" },
+        { w: "perspective", lvl: "b2", en: "a particular attitude towards something", vn: "Quan điểm", syn: "viewpoint, outlook", ipa: "/pəˈspek.tɪv/" },
+        { w: "appreciation", lvl: "b2", en: "recognition of value", vn: "Sự đánh giá cao", syn: "recognition, admiration", ipa: "/əˌpriː.ʃiˈeɪ.ʃən/" },
+        { w: "take place", lvl: "b1", en: "to happen or occur", vn: "Diễn ra", syn: "occur, happen", ipa: "phrase" },
+        { w: "signs", lvl: "b1", en: "visible indicators or notices", vn: "Biển hiệu, dấu hiệu", syn: "notices, markers", ipa: "/saɪnz/" },
+        { w: "presentations", lvl: "b1", en: "talks or displays to an audience", vn: "Bài thuyết trình", syn: "lectures, talks", ipa: "/ˌprez.ənˈteɪ.ʃənz/" },
+        { w: "lacking", lvl: "b2", en: "missing or deficient", vn: "Thiếu", syn: "deficient, wanting", ipa: "/ˈlæk.ɪŋ/" },
+        { w: "reserves", lvl: "b2", en: "areas of land protected for conservation", vn: "Khu bảo tồn", syn: "sanctuaries, preserves", ipa: "/rɪˈzɜːvz/" },
+        { w: "sophisticated", lvl: "b2", en: "complex and refined", vn: "Tinh vi, phức tạp", syn: "advanced, intricate", ipa: "/səˈfɪs.tɪ.keɪ.tɪd/" },
+        { w: "outreach", lvl: "b2", en: "activities to connect with the community", vn: "Tiếp cận cộng đồng", syn: "engagement, extension", ipa: "/ˈaʊt.riːtʃ/" },
+        { w: "conservation workers", lvl: "b2", en: "people employed to protect natural resources", vn: "Nhân viên bảo tồn", syn: "environmental staff, rangers", ipa: "phrase" },
+        { w: "restore", lvl: "b2", en: "to bring back to a former condition", vn: "Khôi phục", syn: "repair, renew", ipa: "/rɪˈstɔːr/" },
+        { w: "ecosystems", lvl: "b2", en: "biological communities of interacting organisms", vn: "Hệ sinh thái", syn: "environments, biomes", ipa: "/ˈiː.kəʊ.sɪs.təmz/" },
+        { w: "undertake", lvl: "b2", en: "to commit to and begin", vn: "Đảm nhận", syn: "engage in, pursue", ipa: "/ˌʌn.dəˈteɪk/" },
+        { w: "variables", lvl: "b2", en: "elements that can change", vn: "Biến số", syn: "factors, unknowns", ipa: "/ˈveə.ri.ə.bəlz/" },
+        { w: "effected", lvl: "c1", en: "brought about or achieved", vn: "Được thực hiện", syn: "accomplished, executed", ipa: "/ɪˈfek.tɪd/" },
+        { w: "oestrus", lvl: "c2", en: "period of sexual receptivity in female mammals", vn: "Thời kỳ động dục", syn: "heat, rut", ipa: "/ˈiː.strəs/" },
+        { w: "breeding rate", lvl: "b2", en: "the frequency of reproduction", vn: "Tỷ lệ sinh sản", syn: "reproduction rate", ipa: "phrase" },
+        { w: "Procedures", lvl: "b2", en: "established methods or steps", vn: "Quy trình", syn: "processes, protocols", ipa: "/prəˈsiː.dʒəz/" },
+        { w: "capturing", lvl: "b2", en: "taking control or catching", vn: "Bắt giữ", syn: "trapping, seizing", ipa: "/ˈkæp.tʃər.ɪŋ/" },
+        { w: "bolstered", lvl: "b2", en: "supported or strengthened", vn: "Củng cố", syn: "reinforced, boosted", ipa: "/ˈbəʊl.stəd/" },
+        { w: "anaesthetics", lvl: "b2", en: "drugs causing loss of sensation", vn: "Thuốc gây mê", syn: "painkillers, sedatives", ipa: "/ˌæn.əsˈθet.ɪks/" },
+        { w: "handling", lvl: "b2", en: "managing or dealing with", vn: "Xử lý, quản lý", syn: "managing, controlling", ipa: "/ˈhænd.lɪŋ/" },
+        { w: "habitat destruction", lvl: "b2", en: "damage to natural environments", vn: "Phá hủy môi trường sống", syn: "environmental degradation", ipa: "phrase" },
+        { w: "ongoing", lvl: "b2", en: "continuing to exist or develop", vn: "Đang diễn ra", syn: "continuing, current", ipa: "/ˈɒŋˌɡəʊ.ɪŋ/" },
+        { w: "essential", lvl: "c1", en: "absolutely necessary", vn: "Cần thiết", syn: "crucial, vital", ipa: "/ɪˈsen.ʃəl/" },
+        { w: "numerous", lvl: "b2", en: "many", vn: "Nhiều", syn: "countless, abundant", ipa: "/ˈnjuː.mə.rəs/" },
+        { w: "vital", lvl: "c1", en: "absolutely necessary or important", vn: "Sống còn", syn: "essential, critical", ipa: "/ˈvaɪ.təl/" },
+        { w: "in terms of", lvl: "b2", en: "with regard to", vn: "Về mặt, xét về", syn: "regarding, concerning", ipa: "phrase" },
+        { w: "a means of", lvl: "b2", en: "a method or way of doing something", vn: "Một phương tiện để", syn: "a way, a method", ipa: "phrase" },
+        { w: "assist", lvl: "b2", en: "to help", vn: "Giúp đỡ", syn: "aid, support", ipa: "/əˈsɪst/" },
+        { w: "environmentally conscious", lvl: "c1", en: "aware of and concerned about the environment", vn: "Có ý thức về môi trường", syn: "eco-aware, green-minded", ipa: "phrase" },
+        { w: "fox", lvl: "b1", en: "a wild carnivorous mammal", vn: "Cáo", syn: "vulpine", ipa: "/fɒks/" },
+        { w: "pigeon", lvl: "b1", en: "a common city bird", vn: "Bồ câu", syn: "dove", ipa: "/ˈpɪdʒ.ɪn/" }
+    ];
+
+    // Build vocabulary table
+    const tbody = document.getElementById("vocab-table-body");
+    vocabulary.forEach(item => {
+        const levelBadge = `<span class="level-badge" style="background:var(--${item.lvl}-color); color:white;">${item.lvl.toUpperCase()}</span>`;
+        tbody.innerHTML += `<tr><td class="word-cell"><b style="color:var(--${item.lvl}-color)">${item.w}</b> ${levelBadge}</td><td><i>${item.ipa}</i></td><td><b>${item.vn}</b></td><td>${item.syn}</td></tr>`;
+    });
+
+    // Tooltip with synonyms and optional context note
+    let activeTooltip = null, hideTimeout = null;
+    function getTooltipContent(wordKey) {
+        const entry = vocabulary.find(v => v.w.toLowerCase() === wordKey.toLowerCase());
+        if (entry) {
+            let content = `<b>📌 ${entry.w} (${entry.lvl.toUpperCase()})</b><i>${entry.ipa}</i><br>🇬🇧 ${entry.en}<br>🇻🇳 ${entry.vn}<div class="synonym">🔁 Synonyms: ${entry.syn}</div>`;
+            if (entry.context) {
+                content += `<div class="context-note">📌 Context in passage: ${entry.context}</div>`;
+            }
+            return content;
+        } else {
+            return `<b>🔍 ${wordKey}</b><br>Meaning: not found in main list`;
+        }
+    }
+    function createTooltip(content, target) {
+        const rect = target.getBoundingClientRect();
+        const div = document.createElement('div');
+        div.className = 'dynamic-tooltip';
+        div.innerHTML = content;
+        document.body.appendChild(div);
+        const tr = div.getBoundingClientRect();
+        let top = rect.top - tr.height - 10, left = rect.left + rect.width/2 - tr.width/2;
+        if (top < 10) top = rect.bottom + 10;
+        if (left < 10) left = 10;
+        if (left + tr.width > window.innerWidth - 10) left = window.innerWidth - tr.width - 10;
+        div.style.top = `${top}px`; div.style.left = `${left}px`;
+        return div;
+    }
+    function showTooltip(e) {
+        const target = e.currentTarget;
+        const word = target.getAttribute('data-word');
+        if (!word) return;
+        const html = getTooltipContent(word);
+        if (hideTimeout) clearTimeout(hideTimeout);
+        if (activeTooltip) activeTooltip.remove();
+        activeTooltip = createTooltip(html, target);
+    }
+    function hideTooltip() {
+        if (hideTimeout) clearTimeout(hideTimeout);
+        hideTimeout = setTimeout(() => { if(activeTooltip){ activeTooltip.remove(); activeTooltip=null; } }, 150);
+    }
+    document.querySelectorAll('.v').forEach(el => {
+        el.addEventListener('mouseenter', showTooltip);
+        el.addEventListener('mouseleave', hideTooltip);
+        const word = el.getAttribute('data-word');
+        if(word) {
+            el.addEventListener('click', (e) => {
+                e.stopPropagation();
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(word);
+                utterance.lang = 'en-GB';
+                window.speechSynthesis.speak(utterance);
+            });
+        }
+    });
+
+    // =============== QUIZ CONFIGURATION (unchanged) ===============
+    const part1_def = [
+        { q: "What does 'captive' mean?", correct: "Confined or imprisoned", opts: ["Free", "Confined or imprisoned", "Wild", "Aggressive"] },
+        { q: "What is 'conservation'?", correct: "Protection of natural resources", opts: ["Destruction of forests", "Protection of natural resources", "Animal hunting", "Urban development"] },
+        { q: "The word 'drought' refers to:", correct: "A prolonged period without rain", opts: ["Heavy rainfall", "A prolonged period without rain", "Flood", "Earthquake"] },
+        { q: "'Extinct' means:", correct: "No longer existing", opts: ["Rare", "No longer existing", "Endangered", "Widespread"] },
+        { q: "What does 'sophisticated' mean?", correct: "Complex and refined", opts: ["Simple", "Complex and refined", "Old-fashioned", "Inefficient"] },
+        { q: "'Parasite' is:", correct: "An organism that lives on a host", opts: ["A helpful insect", "An organism that lives on a host", "A plant", "A predator"] },
+        { q: "What is 'perspective'?", correct: "A particular viewpoint", opts: ["A physical object", "A particular viewpoint", "A type of animal", "A food source"] },
+        { q: "The word 'vital' means:", correct: "Absolutely necessary", opts: ["Optional", "Absolutely necessary", "Harmful", "Minor"] }
+    ];
+    const part2_fill = [
+        { q: "Many animal ______ are at risk of disappearing forever.", correct: "species", opts: ["species", "diets", "movements", "predators"] },
+        { q: "Good zoos provide high-quality ______ and medical care.", correct: "diet", opts: ["diet", "stress", "habitat", "poison"] },
+        { q: "Zoos help prevent ______ by breeding endangered animals.", correct: "extinction", opts: ["extinction", "starvation", "drought", "movement"] },
+        { q: "Some species have been ______ into the wild from zoos.", correct: "reintroduced", opts: ["captured", "reintroduced", "hunted", "ignored"] },
+        { q: "Animal ______ in zoos is limited, but they live safely.", correct: "movement", opts: ["movement", "appreciation", "ostracism", "outreach"] },
+        { q: "Researchers use knowledge about the ______ cycle to manage breeding.", correct: "oestrus", opts: ["oestrus", "drought", "captivity", "specimen"] },
+        { q: "Modern zoos have become more ______ in their educational outreach.", correct: "sophisticated", opts: ["sophisticated", "restricted", "colossal", "vital"] },
+        { q: "Educational programs increase public ______ for wildlife.", correct: "appreciation", opts: ["appreciation", "ostracism", "starvation", "extinction"] }
+    ];
+    const matchingPairs = [
+        { word: "conservation", definition: "protection" }, { word: "extinct", definition: "no longer existing" },
+        { word: "reintroduced", definition: "brought back" }, { word: "captivity", definition: "confinement" },
+        { word: "perspective", definition: "viewpoint" }, { word: "sophisticated", definition: "complex" },
+        { word: "ecosystems", definition: "natural communities" }, { word: "essential", definition: "crucial" },
+        { word: "vital", definition: "critical" }, { word: "ostracism", definition: "exclusion" }
+    ];
+    const part4_phrases = [
+        { q: "'Few and far between' means:", correct: "Rare", opts: ["Common", "Rare", "Numerous", "Frequent"] },
+        { q: "'In the flesh' means:", correct: "In person", opts: ["In a photo", "In person", "In the wild", "In captivity"] },
+        { q: "'Late in the day' implies:", correct: "Too late", opts: ["Early morning", "Too late", "Perfect timing", "Just in time"] }
+    ];
+
+    let part1Items = part1_def.map((item, idx) => ({ type: "mcq", id: idx, q: item.q, correct: item.correct, opts: [...item.opts], answered: false }));
+    let part2Items = part2_fill.map((item, idx) => ({ type: "mcq", id: idx, q: item.q, correct: item.correct, opts: [...item.opts], answered: false }));
+    let part4Items = part4_phrases.map((item, idx) => ({ type: "mcq", id: idx, q: item.q, correct: item.correct, opts: [...item.opts], answered: false }));
+    let matchingSelections = new Array(matchingPairs.length).fill("");
+    let matchingSubmitted = false, matchingScore = 0, mcqCorrect = 0;
+    let totalMCQs = part1_def.length + part2_fill.length + part4_phrases.length;
+    let totalPossible = totalMCQs + matchingPairs.length;
+
+    function formatVocabDetails(word) {
+        const info = vocabulary.find(v => v.w.toLowerCase() === word.toLowerCase()) || { en: word, vn: "", syn: "—", ipa: "—" };
+        return `<div style="margin-top:6px; border-top:1px solid #e2e9f0; padding-top:6px;"><strong>📖 ${word}</strong><br>🇬🇧 ${info.en}<br>🇻🇳 ${info.vn}<br>🔊 ${info.ipa}<br>🔁 ${info.syn}</div>`;
+    }
+
+    function handleMCQ(item, selected, btn, card, expDiv) {
+        if (item.answered) return;
+        item.answered = true;
+        const isCorrect = (selected === item.correct);
+        if (isCorrect) { btn.classList.add('correct'); mcqCorrect++; }
+        else { btn.classList.add('wrong'); card.querySelectorAll('.opt').forEach(b => { if (b.innerText === item.correct) b.classList.add('correct'); }); }
+        card.querySelectorAll('.opt').forEach(b => b.disabled = true);
+        let explanationHtml = `<div><strong>${isCorrect ? '✅ Correct!' : '❌ Incorrect!'}</strong></div><div><strong>Your choice:</strong> ${selected}${formatVocabDetails(selected)}</div>`;
+        if (!isCorrect) explanationHtml += `<div style="margin-top:10px;"><strong>✔ Correct answer:</strong> ${item.correct}${formatVocabDetails(item.correct)}</div>`;
+        expDiv.innerHTML = explanationHtml;
+        expDiv.style.display = 'block';
+        updateTotalScore();
+    }
+
+    function renderQuiz() {
+        const container = document.getElementById('quiz-container');
+        container.innerHTML = '';
+        function renderMCQSection(title, items, startNum) {
+            const titleDiv = document.createElement('div'); titleDiv.className = 'section-title'; titleDiv.innerHTML = `<i class="fas fa-list-ul"></i> ${title}`; container.appendChild(titleDiv);
+            items.forEach((item, idx) => {
+                const card = document.createElement('div'); card.className = 'quiz-card';
+                const qP = document.createElement('p'); qP.style.fontWeight = "600"; qP.style.fontSize = "0.85rem"; qP.innerHTML = `<b>${startNum + idx}. ${item.q}</b>`;
+                card.appendChild(qP);
+                const optsDiv = document.createElement('div'); const expDiv = document.createElement('div'); expDiv.className = 'explanation';
+                item.opts.forEach(opt => {
+                    const btn = document.createElement('button'); btn.className = 'opt'; btn.innerText = opt;
+                    btn.onclick = () => handleMCQ(item, opt, btn, card, expDiv);
+                    optsDiv.appendChild(btn);
+                });
+                card.appendChild(optsDiv); card.appendChild(expDiv); container.appendChild(card);
+            });
+        }
+        renderMCQSection("🧠 PART 1: Multiple Choice (Definitions)", part1Items, 1);
+        renderMCQSection("✍️ PART 2: Fill in Context (MCQ)", part2Items, part1Items.length+1);
+        const matchTitle = document.createElement('div'); matchTitle.className = 'section-title'; matchTitle.innerHTML = `<i class="fas fa-puzzle-piece"></i> 🔗 PART 3: Matching (Synonyms/Definitions)`;
+        container.appendChild(matchTitle);
+        const matchCard = document.createElement('div'); matchCard.className = 'quiz-card';
+        const grid = document.createElement('div'); grid.className = 'matching-grid';
+        const shuffledMatches = [...matchingPairs];
+        for (let i = shuffledMatches.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [shuffledMatches[i], shuffledMatches[j]] = [shuffledMatches[j], shuffledMatches[i]]; }
+        shuffledMatches.forEach((pair) => {
+            const originalIndex = matchingPairs.findIndex(p => p.word === pair.word);
+            const row = document.createElement('div'); row.className = 'match-row';
+            const headerDiv = document.createElement('div'); headerDiv.className = 'match-row-header';
+            const wordSpan = document.createElement('span'); wordSpan.className = 'match-word'; wordSpan.innerHTML = `<strong>${pair.word}</strong>`;
+            const select = document.createElement('select'); select.className = 'match-select';
+            select.innerHTML = `<option value="">-- Select meaning --</option>`;
+            matchingPairs.forEach(defItem => { select.innerHTML += `<option value="${defItem.definition}">${defItem.definition}</option>`; });
+            if (matchingSubmitted) select.disabled = true;
+            if (matchingSelections[originalIndex]) select.value = matchingSelections[originalIndex];
+            select.addEventListener('change', (e) => { if (!matchingSubmitted) matchingSelections[originalIndex] = e.target.value; });
+            headerDiv.appendChild(wordSpan); headerDiv.appendChild(select); row.appendChild(headerDiv);
+            const detailDiv = document.createElement('div'); detailDiv.className = 'match-detail'; row.appendChild(detailDiv); grid.appendChild(row);
+        });
+        matchCard.appendChild(grid);
+        const submitBtn = document.createElement('button'); submitBtn.innerText = matchingSubmitted ? "✔ Matching Completed" : "Submit Matching"; submitBtn.className = 'matching-submit';
+        if (matchingSubmitted) submitBtn.disabled = true;
+        submitBtn.onclick = () => {
+            if (matchingSubmitted) return;
+            matchingSubmitted = true; matchingScore = 0;
+            const rows = grid.querySelectorAll('.match-row');
+            rows.forEach((row, idx) => {
+                const select = row.querySelector('.match-select'); const selectedDef = select.value;
+                const wordSpan = row.querySelector('.match-word strong').innerText;
+                const originalPair = matchingPairs.find(p => p.word === wordSpan);
+                const detailDiv = row.querySelector('.match-detail');
+                const vocabInfo = vocabulary.find(v => v.w.toLowerCase() === originalPair.word) || { en: originalPair.word, vn: "", syn: "—", ipa: "—" };
+                if (selectedDef === originalPair.definition) {
+                    matchingScore++;
+                    detailDiv.innerHTML = `<i class="fas fa-check-circle" style="color:#2c9c6e;"></i> ✅ Correct! <b>${originalPair.word}</b> → ${originalPair.definition}<br>📖 ${vocabInfo.en}<br>🇻🇳 ${vocabInfo.vn}<br>🔊 ${vocabInfo.ipa}<br>🔁 ${vocabInfo.syn}`;
+                } else {
+                    detailDiv.innerHTML = `<i class="fas fa-times-circle" style="color:#d45c8c;"></i> ❌ Incorrect. Correct: ${originalPair.definition}<br><b>${originalPair.word}</b> (${vocabInfo.en})<br>🇻🇳 ${vocabInfo.vn}<br>🔊 ${vocabInfo.ipa}<br>🔁 ${vocabInfo.syn}`;
+                }
+                detailDiv.classList.add('show'); select.disabled = true;
+            });
+            submitBtn.innerText = "Matching Completed"; submitBtn.disabled = true;
+            updateTotalScore();
+        };
+        matchCard.appendChild(submitBtn); container.appendChild(matchCard);
+        renderMCQSection("🧩 PART 4: Phrases & Idioms", part4Items, part1Items.length+part2Items.length+1);
+        updateTotalScore();
+    }
+
+    function updateTotalScore() { const totalMatchScore = matchingSubmitted ? matchingScore : 0; const totalCorrect = mcqCorrect + totalMatchScore; document.getElementById('scoreDisplay').innerText = `${totalCorrect} / ${totalPossible}`; }
+    function resetFullQuiz() { part1Items.forEach(i => i.answered = false); part2Items.forEach(i => i.answered = false); part4Items.forEach(i => i.answered = false); mcqCorrect = 0; matchingSelections.fill(""); matchingSubmitted = false; matchingScore = 0; renderQuiz(); }
+    renderQuiz(); document.getElementById('resetQuizBtn').addEventListener('click', resetFullQuiz);
+</script>
+</body>
+</html>
